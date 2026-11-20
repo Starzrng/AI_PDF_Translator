@@ -1,0 +1,1600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Creality Inspect — Beginner's Guide</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #202124; line-height: 1.45; max-width: 980px; margin: 0 auto; }
+  h1, h2, h3, h4, h5 { line-height: 1.2; break-after: avoid; }
+  h1 { font-size: 26px; margin-top: 0; }
+  h2 { font-size: 21px; margin-top: 28px; }
+  h3, h4 { font-size: 17px; margin-top: 22px; }
+  p, li { font-size: 10.5pt; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0 18px; break-inside: avoid; }
+  th, td { border: 1px solid #b8bcc2; padding: 5px 7px; vertical-align: top; }
+  th { background: #f1f3f4; }
+  img { max-width: 100%; height: auto; display: block; margin: 12px auto; break-inside: avoid; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<article class="manual-content">
+<h1> Creality Inspect Beginner's Guide</h1>
+<h2> 1 Software Introduction</h2>
+<p>Creality Inspect is a 3D inspection software. By comparing a reference model with a scan model, it completes model alignment, deviation inspection, dimensional measurement, geometric tolerance evaluation, template inspection, and inspection report output.</p>
+<p>The software includes the following modules:</p>
+<ul>
+<li>Quick Inspection: consolidates frequently used functions so that users can complete an inspection workflow quickly</li>
+<li>Comparison: performs model alignment, deviation analysis, and deviation annotation</li>
+<li>Measurement: creates geometric features, establishes datums and coordinate systems, and performs dimensional measurement and geometric tolerance evaluation</li>
+<li>Report Output: creates report pages, generates reports, and exports inspection reports</li>
+<li>View: adjusts the model viewing direction, display status, and 3D view operations</li>
+<li>Project Management: selects objects, builds groups, and views object properties and inspection results</li>
+</ul>
+<p>Typical Use Cases</p>
+<ul>
+<li>Comparing 3D-printed scan data with CAD: view the color-coded distribution of warpage, shrinkage, and forming deviation, and locate excess and shortage areas</li>
+<li>First-article inspection of injection-molded and stamped parts: inspect surface deviation along the mold opening direction or free-form surface direction to evaluate molding quality</li>
+<li>Precision inspection of shaft and disc parts: measure radial dimensions, coaxiality, circular runout, and other geometric tolerances against drawing requirements</li>
+<li>Critical dimension sampling: quickly measure hole positions, slot widths, face spacing, and other critical dimensions, and judge pass/fail automatically against tolerances</li>
+<li>Batch part inspection: save the first inspection workflow as a template, reproduce it for parts of the same type with one click, and output an inspection report with the company logo</li>
+</ul>
+<p>If you are using the software for the first time, start with Quick Inspection — it arranges the most commonly used functions in inspection order, and one walkthrough completes a full inspection.</p>
+<h2> 2 Starting the Software</h2>
+<p>Register and log in with a Creality account on first use. After logging in, you can create a new inspection project, open an existing project (*.crealityInspect), or continue from a recent project list.</p>
+<h2> 3 Quick Inspection</h2>
+<p>The common inspection workflow is as follows:</p>
+<p>New Project → Import reference model and scan model → Complete model alignment → Run deviation inspection → Create the required geometric features → Perform dimensional measurement or geometric tolerance evaluation → View inspection results → Generate report → Save project</p>
+<p>The Quick Inspection toolbar is divided into the following groups in inspection order:</p>
+<div><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Functions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Import</td>
+<td>Import Model</td>
+<td>Imports a reference model or scan model</td>
+</tr>
+<tr>
+<td>Model Alignment</td>
+<td>Automatic Alignment, Other Alignments</td>
+<td>Automatic Alignment is applied with a single click; other alignment methods are available in the Other Alignments drop-down list</td>
+</tr>
+<tr>
+<td>Deviation Inspection</td>
+<td>Overall Deviation, Cross-Section Deviation, Curve Deviation</td>
+<td>Calculates the deviation distribution on the model surface, cross-section, or curve</td>
+</tr>
+<tr>
+<td>Deviation Annotation</td>
+<td>Deviation Annotation</td>
+<td>Adds annotations to the color map of Overall, Cross-Section, or Curve Deviation</td>
+</tr>
+<tr>
+<td>Create Features</td>
+<td>Buttons for points, lines, planes, circles, etc.</td>
+<td>Creates the geometric features required for inspection</td>
+</tr>
+<tr>
+<td>Datum and Coordinates</td>
+<td>Create Datum, Create Coordinate System</td>
+<td>Establishes inspection datums and measurement coordinate systems</td>
+</tr>
+<tr>
+<td>Basic Measurement</td>
+<td>Angle Measurement, Measure Length, Measure Radial Distance</td>
+<td>Measures key dimensions of different features</td>
+</tr>
+<tr>
+<td>Report Output</td>
+<td>Create Report Page, Generate Report</td>
+<td>Consolidates inspection data and outputs an inspection report</td>
+</tr>
+</tbody>
+</table></div>
+<p>The functions in Quick Inspection are identical to the functions of the same name in the Comparison and Measurement modules.</p>
+<h2> 4 Import Model</h2>
+<p>Import CAD or mesh models as inspection references or scan objects.</p>
+<p>Supported models:</p>
+<div><table>
+<thead>
+<tr>
+<th>File Type</th>
+<th>Supported Formats</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAD model</td>
+<td>.igs, .iges, .step, .stp, .brep</td>
+<td>Automatically used as the reference model</td>
+</tr>
+<tr>
+<td>Mesh model</td>
+<td>.ply, .stl, .obj, .qobj, .off</td>
+<td>Selected by the user as the reference model or scan model</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reference model represents the design intent or inspection datum of the product; the scan model represents the actual inspected object obtained by scanning.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Click Import Model</li>
+<li>Select the model file to import</li>
+<li>Confirm the import</li>
+<li>Wait until the model finishes loading</li>
+<li>Check that the model has been added to the current project</li>
+</ol>
+<p>When a CAD model is imported, the software automatically sets it as the reference model.</p>
+<p>When a mesh model is imported, the software prompts you to select the purpose of the file:</p>
+<ul>
+<li>Reference Model</li>
+<li>Scan Model</li>
+</ul>
+<p>When multiple mesh files are imported at the same time, confirm the purpose of each file separately.</p>
+<p><img alt="001_figure_4-1.png" src="images/001_figure_4-1.png"/></p>
+<p>Caption: Figure 4-1 Selecting the file purpose when importing a mesh model</p>
+<h2> 5 Comparison Module</h2>
+<h4> 5.1 Model Alignment</h4>
+<p>Model alignment is a prerequisite for model inspection.</p>
+<ul>
+<li>Purpose: the software can extract reference features and calculate the measured deviation only after the scan model is correctly positioned in the coordinate system of the reference model. Alignment is a prerequisite for all inspection operations.</li>
+<li>Composition: every alignment consists of three elements — the reference model, the model to be aligned, and the constraint basis (the points, planes, coordinate systems, or fitting relations used to determine the pose). Alignment methods differ essentially in their constraint basis.</li>
+<li>Levels and hierarchy:</li>
+<li>Coarse alignment: establishes the overall pose and quickly squares up the scan model; it serves as the basis for fine alignment</li>
+<li>Fine alignment: applies constraints based on datums or features on top of coarse alignment, giving higher positioning accuracy</li>
+<li>Hierarchy: fine alignment follows coarse alignment. If the coarse alignment changes, the fine alignment performed under it must be repeated.</li>
+</ul>
+<p>General requirements:</p>
+<ul>
+<li>Specify the reference model and scan model during import, and confirm that the units of the two models are consistent</li>
+<li>Alignment changes only the pose, not the model size; the coordinate system of the reference model is fixed and the scan model is registered</li>
+<li>Geometric elements of the reference model can be picked directly; the scan model cannot be picked directly, so points must be constructed by fitting or point selection</li>
+</ul>
+<p>Alignment Overview</p>
+<p>Alignment	Operation	Level	Constraint Basis	Typical Use	Core Input<br/>
+Automatic Alignment	Automatic	Coarse	Global iterative fitting	General parts without explicit datum requirements	Reference model, scan model, alignment mode<br/>
+Manual Alignment	Manual	Coarse	Feature points	When automatic alignment performs poorly	3 manually matched point pairs<br/>
+RPS Alignment	Manual	Fine	Non-solid features (projected)	Coarse alignment completed, high accuracy required	3 projected feature pairs<br/>
+3-2-1 Alignment	Manual	Fine	Coordinate system from three planes, 6 points in total	Parts with clear three-axis datum planes	6 points<br/>
+Coordinate System Alignment	Manual	Fine	Local coordinate systems of both models	Coordinate systems already built by the same rule	Local coordinate systems<br/>
+Datum Alignment	Manual	Fine	Corresponding constructed geometry	Evaluation per drawing datums, degrees of freedom must be controlled	3 corresponding constructed geometry pairs<br/>
+Local Alignment	Manual	Fine	Local region fitting	Globally correct, locally out of tolerance	At least 1 feature region</p>
+<p>5.1.1 Coarse Alignment</p>
+<p>If the inspection accuracy requirement is not high, subsequent inspection can be performed directly after coarse alignment; if high accuracy is required, perform fine alignment after coarse alignment.</p>
+<p>Coarse alignment establishes the initial alignment of the models. The software provides two methods, Automatic Alignment and Manual Alignment, and both can serve as the starting point for fine alignment.</p>
+<p>5.1.1.1 Automatic Alignment</p>
+<p>Automatic Alignment is the recommended coarse alignment method for the first inspection.</p>
+<ul>
+<li>Typical use: general parts without explicit datum requirements, where the overall pose must be established quickly.</li>
+<li>Constraint basis: the software automatically solves and adjusts the pose of the scan model so that it coincides with the reference model.</li>
+<li>Inputs: reference model, scan model, alignment mode.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Automatic Alignment;</li>
+<li>Select the reference model and the scan model;</li>
+<li>Select the alignment mode. Standard mode is selected by default; switch to High Precision mode if a more accurate automatic alignment is required;</li>
+<li>Click Create.</li>
+</ol>
+<p>Alignment mode: use Standard mode when the model surface has clear structure; use High Precision mode when the surface structure is indistinct or flat. For rotationally symmetric parts, High Precision mode or Manual Alignment is recommended.</p>
+<p><img alt="002_figure_5-1-1.png" src="images/002_figure_5-1-1.png"/></p>
+<p>Caption: Figure 5-1-1 Import the models and confirm the alignment accuracy</p>
+<p><img alt="003_figure_5-1-2.png" src="images/003_figure_5-1-2.png"/></p>
+<p>Caption: Figure 5-1-2 Wait for the alignment to complete</p>
+<p><img alt="004_figure_5-1-3.png" src="images/004_figure_5-1-3.png"/></p>
+<p>Caption: Figure 5-1-3 Automatic alignment completed</p>
+<p>5.1.1.2 Manual Alignment</p>
+<p>Manual Alignment is a coarse alignment method performed manually when automatic alignment performs poorly.</p>
+<ul>
+<li>Typical use: when automatic alignment performs poorly, or when corresponding positions must be specified.</li>
+<li>Constraint basis: 3 matched point pairs.</li>
+<li>Inputs: reference model, scan model, 3 manually selected point features.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Manual Alignment;</li>
+<li>Pick 3 feature points on the reference model;</li>
+<li>On the scan model, select the 3 corresponding feature points at positions close to or identical with those on the reference model, in the same order as they were picked on the reference model;</li>
+<li>Click Create.</li>
+</ol>
+<p>Feature point requirements: the three feature points on the same model must not be collinear and should be spread as far apart as possible. Prefer corners, hole positions, bosses, and other clearly defined structures.</p>
+<p><img alt="005_figure_5-1-4.png" src="images/005_figure_5-1-4.png"/></p>
+<p>Caption: Figure 5-1-4 Import the models and confirm the alignment accuracy</p>
+<p><img alt="006_figure_5-1-5.png" src="images/006_figure_5-1-5.png"/></p>
+<p>Caption: Figure 5-1-5 Manually pick points on the reference model</p>
+<p><img alt="007_figure_5-1-6.png" src="images/007_figure_5-1-6.png"/></p>
+<p>Caption: Figure 5-1-6 Manually select points on the scan model</p>
+<p><img alt="008_figure_5-1-7.png" src="images/008_figure_5-1-7.png"/></p>
+<p>Caption: Figure 5-1-7 Manual alignment completed</p>
+<p>5.1.2 Fine Alignment</p>
+<p>Fine alignment applies constraints on top of coarse alignment to perform a second alignment; the result is used for formal comparison and evaluation. The software provides five methods, distinguished by their constraint basis.</p>
+<p>5.1.2.1 RPS Alignment</p>
+<p>RPS Alignment is used when specified holes, planes, and other geometric features have inspection accuracy requirements.</p>
+<ul>
+<li>Typical use: parts that have completed coarse alignment and require features with projection relations to further improve alignment accuracy.</li>
+<li>Constraint basis: at least 3 feature pairs with projection relations.</li>
+<li>Prerequisites: coarse alignment is complete; both models already have at least 3 pairs of identical features with projection relations (for example, three circles or three points). The projection can be created by Associated Projection or Best-Fit Projection.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click RPS Alignment;</li>
+<li>On the reference model, select at least three groups of geometric features that have projection relations;</li>
+<li>Click Create.</li>
+</ol>
+<p>Note: RPS Alignment uses features with projection relations to constrain the alignment pose. If the projection relations are not established as required, this alignment method cannot be executed.</p>
+<p><img alt="009_figure_5-1-8.png" src="images/009_figure_5-1-8.png"/></p>
+<p>Caption: Figure 5-1-8 Confirm that coarse alignment is complete</p>
+<p><img alt="010_figure_5-1-9.png" src="images/010_figure_5-1-9.png"/></p>
+<p>Caption: Figure 5-1-9 Confirm that the reference and scan models have at least three groups of geometric features with projection relations</p>
+<p><img alt="011_figure_5-1-10.png" src="images/011_figure_5-1-10.png"/></p>
+<p>Caption: Figure 5-1-10 Select the geometric features with projection relations in the 3D view</p>
+<p><img alt="012_figure_5-1-11.png" src="images/012_figure_5-1-11.png"/></p>
+<p>Caption: Figure 5-1-11 RPS alignment completed</p>
+<p>5.1.2.2 3-2-1 Alignment</p>
+<p>3-2-1 Alignment aligns the scan model to a specified coordinate system and is used when the inspection requires a specified coordinate system.</p>
+<ul>
+<li>Typical use: parts with clear three-axis datum planes.</li>
+<li>Constraint basis: the 6 locating points selected in 3-2-1 order (three points define the primary plane, two points define the direction, and one point defines the origin).</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Determine the coordinate system position of the reference model, or obtain the alignment coordinate system requirement from the CAD drawing;</li>
+<li>Click 3-2-1 Alignment;</li>
+<li>Select the scan model, and in the 3D view select six points on the scan model to build the alignment coordinate system;</li>
+<li>Select the coordinate system construction method: 6 methods are supported, including ZZZ-YY-X, ZZZ-XX-Y, and YYY-ZZ-X. The method depends on the inspection datum coordinate system;</li>
+<li>Select the spatial points. Taking ZZZ-YY-X as an example, first select or construct three points in the 3D view to define the Z constraint, then select or construct two points to define the Y constraint, and finally define the origin with one point;</li>
+<li>Preview and confirm: after the spatial points are selected, preview the constructed coordinate system in the 3D view and confirm that it matches the coordinate system position of the reference model. The commands Reverse Plane and Reverse Line can be used to correct the positive direction of each axis;</li>
+<li>After confirming the coordinate system position, click Create.</li>
+</ol>
+<p><img alt="013_figure_5-1-12.png" src="images/013_figure_5-1-12.png"/></p>
+<p>Caption: Figure 5-1-12 Confirm the coordinate system of the reference model in the 3D model</p>
+<p><img alt="014_figure_5-1-13.png" src="images/014_figure_5-1-13.png"/></p>
+<p>Caption: Figure 5-1-13 Confirm that coarse alignment is complete</p>
+<p><img alt="015_figure_5-1-14.png" src="images/015_figure_5-1-14.png"/></p>
+<p>Caption: Figure 5-1-14 Select or construct points on the scan model and preview the coordinate system position</p>
+<p><img alt="016_figure_5-1-15.png" src="images/016_figure_5-1-15.png"/></p>
+<p>Caption: Figure 5-1-15 3-2-1 alignment completed</p>
+<p>5.1.2.3 Coordinate System Alignment</p>
+<p>Coordinate System Alignment is a fine alignment method that uses the local coordinate systems of the reference model and the scan model as alignment constraints.</p>
+<ul>
+<li>Typical use: parts whose local coordinate systems have been built on each model according to the same rule.</li>
+<li>Constraint basis: the local coordinate system of each model.</li>
+<li>Prerequisites: both models have the required point, line, and plane features constructed by the same rule, and local coordinate systems have been created.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Coordinate System Alignment;</li>
+<li>Select both models and their coordinate systems;</li>
+<li>Click Create.</li>
+</ol>
+<p><img alt="017_figure_5-1-16.png" src="images/017_figure_5-1-16.png"/></p>
+<p>Caption: Figure 5-1-16 Confirm that coarse alignment is complete</p>
+<p><img alt="018_figure_5-1-17.png" src="images/018_figure_5-1-17.png"/></p>
+<p>Caption: Figure 5-1-17 Create a coordinate system in the specified region of the reference model</p>
+<p><img alt="019_figure_5-1-18.png" src="images/019_figure_5-1-18.png"/></p>
+<p>Caption: Figure 5-1-18 Create the corresponding coordinate system in the same region of the scan model</p>
+<p><img alt="020_figure_5-1-19.png" src="images/020_figure_5-1-19.png"/></p>
+<p>Caption: Figure 5-1-19 Select the two coordinate systems to complete coordinate system alignment</p>
+<p>5.1.2.4 Datum Alignment</p>
+<p>Datum Alignment is a fine alignment method that uses corresponding geometric features on the reference model and the scan model to constrain degrees of freedom.</p>
+<ul>
+<li>Typical use: parts evaluated against drawing datums, parts whose degrees of freedom must be controlled, or parts that require geometric tolerance output.</li>
+<li>Constraint basis: corresponding constructed geometry on both models.</li>
+<li>Prerequisites: both models have 3 features at the same position and of the same type (for example, three perpendicular planes; two perpendicular lines or cylinders; three points or three circles).</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Datum Alignment;</li>
+<li>Select both models;</li>
+<li>Select 3 groups of identical features on each model, and set the direction to reverse if necessary;</li>
+<li>When the remaining degrees of freedom reach 0, click Create.</li>
+</ol>
+<p>Calculation mode: select Geometry to generate a standard alignment, or GD&amp;T to generate an alignment associated with geometric tolerances.</p>
+<p><img alt="021_figure_5-1-20.png" src="images/021_figure_5-1-20.png"/></p>
+<p>Caption: Figure 5-1-20 Confirm that coarse alignment is complete</p>
+<p><img alt="022_figure_5-1-21.png" src="images/022_figure_5-1-21.png"/></p>
+<p>Caption: Figure 5-1-21 Construct 3 identical feature pairs on both models</p>
+<p><img alt="023_figure_5-1-22.png" src="images/023_figure_5-1-22.png"/></p>
+<p>Caption: Figure 5-1-22 Select the existing three feature groups</p>
+<p><img alt="024_figure_5-1-23.png" src="images/024_figure_5-1-23.png"/></p>
+<p>Caption: Figure 5-1-23 Datum alignment completed</p>
+<p>5.1.2.5 Local Alignment</p>
+<p>Local Alignment is a fine alignment method that focuses on optimizing the alignment of a local region.</p>
+<ul>
+<li>Typical use: parts that are positioned correctly overall but are locally out of tolerance, or where the local alignment result is unsatisfactory.</li>
+<li>Constraint basis: fitting of a local mesh region to the corresponding CAD region.</li>
+<li>Prerequisites: coarse alignment is complete.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Local Alignment;</li>
+<li>Select the reference model;</li>
+<li>Use the lasso or rectangle to pick at least 1 feature region on the mesh;</li>
+<li>Click Create.</li>
+</ol>
+<p>Note: Local Alignment is calculated only within the selected region. It removes the influence of the overall positioning and evaluates the local deviation separately.</p>
+<p><img alt="025_figure_5-1-24.png" src="images/025_figure_5-1-24.png"/></p>
+<p>Caption: Figure 5-1-24 Confirm that coarse alignment is complete</p>
+<p><img alt="026_figure_5-1-25.png" src="images/026_figure_5-1-25.png"/></p>
+<p>Caption: Figure 5-1-25 Select the local mesh region to be aligned on the scan model</p>
+<p><img alt="027_figure_5-1-26.png" src="images/027_figure_5-1-26.png"/></p>
+<p>Caption: Figure 5-1-26 Fit of the selected region after local alignment</p>
+<h4> 5.2 Deviation Inspection</h4>
+<p>Compare the reference model with the scan model to obtain the deviation distribution on the model surface, cross-section, or curve, and determine whether the part is out of tolerance.</p>
+<p>Common prerequisites for all inspections in this chapter: the reference model and scan model have been imported and model alignment has been completed. Alignment accuracy directly affects the deviation values; if the alignment deviation is large, the calculation result is not meaningful.</p>
+<p>Reading the results:</p>
+<ul>
+<li>The deviation value is the offset of the scanned surface relative to the reference surface; the positive and negative directions follow the color scale</li>
+<li>Colors correspond to deviation value ranges; the parts beyond the upper and lower tolerance limits are displayed in the out-of-tolerance color</li>
+<li>Pass/fail is judged by the specified tolerance upper limit and tolerance lower limit</li>
+<li>Different calculation methods use different value definitions; the same method should be used for the same batch of parts</li>
+</ul>
+<p>5.2.1 Overall Deviation</p>
+<p>Compares the surface difference between the reference model and the scan model and generates a color-coded deviation map</p>
+<p>The software provides two deviation calculation methods:</p>
+<ul>
+<li>Shortest Distance Method: calculates the shortest distance from each point on the scan model to the reference model surface as the deviation value of that point. It does not depend on a specific direction and is suitable for free-form surfaces or cases without an explicit inspection direction; it is the most commonly used method</li>
+<li>Specified Direction Method: calculates the deviation along a specified direction (such as the X/Y/Z axis or a custom vector). It is suitable for cases with an explicit inspection direction, for example inspecting the surface deviation of stamped or injection-molded parts along the mold opening direction</li>
+</ul>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Click Overall Deviation</li>
+<li>Select the calculation method: Shortest Distance Method or Specified Direction Method</li>
+<li>Select the reference model and the scan model</li>
+<li>Set the color scale range, tolerance upper limit, and tolerance lower limit</li>
+<li>Run the calculation</li>
+<li>View the deviation distribution and the color scale</li>
+</ol>
+<p>The deviation result depends on alignment accuracy. If the distribution is clearly abnormal, check the alignment result first.</p>
+<p><img alt="028_figure_5-2-1.png" src="images/028_figure_5-2-1.png"/></p>
+<p>Caption: Figure 5-2-1 Calculate overall deviation based on the alignment result</p>
+<p><img alt="029_figure_5-2-2.png" src="images/029_figure_5-2-2.png"/></p>
+<p>Caption: Figure 5-2-2 Select the Shortest Distance Method</p>
+<p><img alt="030_figure_5-2-3.png" src="images/030_figure_5-2-3.png"/></p>
+<p>Caption: Figure 5-2-3 Overall deviation result</p>
+<p>5.2.2 Cross-Section Deviation</p>
+<p>Compares the profile difference between two models on a specified cross-section</p>
+<p>Before use, complete model alignment and create the plane feature used for the cross-section in advance.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Create the plane feature required for the cross-section</li>
+<li>Click Cross-Section Deviation</li>
+<li>Select the reference model and the scan model</li>
+<li>Select the plane feature as the cross-section</li>
+<li>Run the deviation calculation</li>
+<li>View the cross-section profile and deviation result</li>
+</ol>
+<p><img alt="031_figure_5-2-4.png" src="images/031_figure_5-2-4.png"/></p>
+<p>Caption: Figure 5-2-4 Select the cross-section plane feature</p>
+<p><img alt="032_figure_5-2-5.png" src="images/032_figure_5-2-5.png"/></p>
+<p>Caption: Figure 5-2-5 Cross-section deviation result</p>
+<p>5.2.3 Curve Deviation</p>
+<p>Compares the shape difference between the reference curve and the corresponding curve on the scan model</p>
+<p>Before use, complete model alignment and construct the reference curve in advance.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Construct the reference curve</li>
+<li>Click Curve Deviation</li>
+<li>Select the reference curve and the corresponding curve on the scan model</li>
+<li>Set the deviation range and tolerance</li>
+<li>Run the calculation</li>
+<li>View the curve deviation result</li>
+</ol>
+<p>Tip: when constructing the reference curve, hold Shift and use the point picking mode in the 3D view to select points on the CAD model.</p>
+<p><img alt="033_figure_5-2-6.png" src="images/033_figure_5-2-6.png"/></p>
+<p>Caption: Figure 5-2-6 Construct the reference curve</p>
+<p><img alt="034_figure_5-2-7.png" src="images/034_figure_5-2-7.png"/></p>
+<p>Caption: Figure 5-2-7 Curve deviation result</p>
+<p>5.2.4 Dimensional Deviation</p>
+<p>Compares the size, position, or orientation difference of associated features and judges pass/fail</p>
+<p>Dimensional Deviation evaluates a pair of associated features: a reference feature on the reference model and a scan feature on the scan model. The association can be established by Best-Fit Projection or Associated Projection; the difference is whether the scan feature is generated by the software or created by the user.</p>
+<p>Method 1: Best-Fit Projection (CAD feature first, scan feature fitted by the software)</p>
+<p>Only the reference model needs a feature; the corresponding feature on the scan model is fitted automatically by the software.</p>
+<p>Typical use: the reference model is a CAD model, the scan data is complete, and manual modeling should be minimized.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Create the reference feature on the reference model in CAD mode (point, line, plane, etc.)</li>
+<li>Click Best-Fit Projection</li>
+<li>Select the reference feature</li>
+<li>Select the scan model</li>
+<li>Select Use fixed distance and set the distance value as needed, or adjust Maximum Normal Vector Angle</li>
+<li>Run the fitting; the software automatically generates the corresponding feature on the scan model</li>
+<li>Check the fitting result and confirm that the position and shape of the scan feature are as expected</li>
+<li>Click Dimensional Deviation</li>
+<li>Select the associated features to compare</li>
+<li>Set the tolerance</li>
+<li>Run the calculation and view the nominal value, actual value, deviation, and pass/fail status</li>
+</ol>
+<p>If the fitting result is unsatisfactory, adjust the parameters above and fit again before running Dimensional Deviation.</p>
+<p><img alt="035_figure_5-2-8.png" src="images/035_figure_5-2-8.png"/></p>
+<p>Caption: Figure 5-2-8 Method 1: create a line feature on the CAD model</p>
+<p><img alt="036_figure_5-2-9.png" src="images/036_figure_5-2-9.png"/></p>
+<p>Caption: Figure 5-2-9 The created line feature</p>
+<p><img alt="037_figure_5-2-10.png" src="images/037_figure_5-2-10.png"/></p>
+<p>Caption: Figure 5-2-10 Apply Best-Fit Projection to the line feature</p>
+<p><img alt="038_figure_5-2-11.png" src="images/038_figure_5-2-11.png"/></p>
+<p>Caption: Figure 5-2-11 The line after Best-Fit Projection</p>
+<p><img alt="039_figure_5-2-12.png" src="images/039_figure_5-2-12.png"/></p>
+<p>Caption: Figure 5-2-12 Run Dimensional Deviation</p>
+<p><img alt="040_figure_5-2-13.png" src="images/040_figure_5-2-13.png"/></p>
+<p>Caption: Figure 5-2-13 Dimensional deviation result</p>
+<p>Method 2: Associated Projection (features created on both sides, then associated manually)</p>
+<p>Create features on the reference model and on the scan model separately, then establish their correspondence manually through Associated Projection.</p>
+<p>Typical use: the scan model already has usable fitted features, or the correspondence between the two features must be controlled precisely.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Create the reference feature on the reference model in CAD mode</li>
+<li>Create the corresponding scan feature on the scan model in Fit mode</li>
+<li>Click Associated Projection</li>
+<li>Select the reference feature</li>
+<li>Select the scan feature</li>
+<li>Click Create to complete the association</li>
+<li>Click Dimensional Deviation</li>
+<li>Select the associated features to compare</li>
+<li>Set the tolerance</li>
+<li>Run the calculation and view the nominal value, actual value, deviation, and pass/fail status</li>
+</ol>
+<p>The reference feature and the scan feature must be located at the same structural position of the part and must be of the same geometric type (line to line, circle to circle, plane to plane). Otherwise the association cannot be established or the result is invalid.</p>
+<p>Differences Between the Two Association Methods</p>
+<div><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Best-Fit Projection</th>
+<th>Associated Projection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feature creation</td>
+<td>Only on the reference model</td>
+<td>On both the reference model and the scan model</td>
+</tr>
+<tr>
+<td>Source of scan feature</td>
+<td>Fitted automatically by the software from the reference feature</td>
+<td>Created manually by the user</td>
+</tr>
+<tr>
+<td>Workload</td>
+<td>Low; one projection completes the task</td>
+<td>Higher; two features must be created and associated</td>
+</tr>
+<tr>
+<td>Control precision</td>
+<td>Depends on the fitting range and scan data quality</td>
+<td>Better controllability; correspondence can be confirmed item by item</td>
+</tr>
+<tr>
+<td>Typical use</td>
+<td>Regular structures, complete scan data, efficiency-oriented</td>
+<td>Incomplete scan data, complex structures, precise control required</td>
+</tr>
+</tbody>
+</table></div>
+<p>After the association is established by either method, the operation steps, result fields, and judgment rules of Dimensional Deviation are identical.</p>
+<p>5.2.5 Deviation Annotation</p>
+<p>Selects positions on the deviation map and displays the deviation value, tolerance range, and pass/fail status</p>
+<p>Before use, complete the calculation of Overall Deviation, Cross-Section Deviation, or Curve Deviation.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Click Deviation Annotation</li>
+<li>Select the deviation result to be annotated</li>
+<li>Select the annotation position on the deviation map</li>
+<li>Set the content to be displayed</li>
+<li>Complete the annotation</li>
+<li>View the deviation value and pass/fail status</li>
+</ol>
+<p>Deviation annotations can display:</p>
+<ul>
+<li>Deviation value</li>
+<li>Tolerance lower limit</li>
+<li>Tolerance upper limit</li>
+<li>Pass/fail status</li>
+</ul>
+<p>Tip: annotations can be dragged by holding Shift. After the deviation result is deleted or recalculated, the corresponding annotations may need to be regenerated.</p>
+<p><img alt="041_figure_5-2-14.png" src="images/041_figure_5-2-14.png"/></p>
+<p>Caption: Figure 5-2-14 Deviation annotation result</p>
+<p>5.2.6 Customizing the Color Scale</p>
+<p>Adjusts the deviation range, tolerance range, and color display according to inspection requirements</p>
+<p>Operation steps:</p>
+<ol>
+<li>Open the color scale settings</li>
+<li>Set the maximum and minimum deviation values</li>
+<li>Set the tolerance upper limit and tolerance lower limit</li>
+<li>Modify the colors of different ranges as needed</li>
+<li>Apply the settings</li>
+<li>View the updated deviation map</li>
+</ol>
+<p>The color scale configuration is saved with the current project and applied to the inspection report.</p>
+<p><img alt="042_figure_5-2-15.png" src="images/042_figure_5-2-15.png"/></p>
+<p>Caption: Figure 5-2-15 Modify color scale colors</p>
+<p><img alt="043_figure_5-2-16.png" src="images/043_figure_5-2-16.png"/></p>
+<p>Caption: Figure 5-2-16 Modify color scale values</p>
+<h2> 6 Measurement Module</h2>
+<h4> 6.1 Selecting Measurement Targets</h4>
+<p>Measurement targets can be selected in three ways:</p>
+<ul>
+<li>Drop-down selection: select an existing feature from the drop-down list in the measurement dialog</li>
+<li>Shift selection: hold Shift and click an existing feature directly in the 3D view</li>
+<li>Shift quick point creation: hold Shift and click a position on the model where no feature exists yet; the software automatically creates a point feature and uses it for the current measurement — an extracted point on the CAD model or a fitted point on the scan model</li>
+</ul>
+<p>Point features created quickly with Shift are also listed under Geometric Features in the project tree and can be reused in later inspections.</p>
+<p>This section applies to Angle Measurement, Measure Length, and Measure Radial Distance in Basic Measurement.</p>
+<h4> 6.2 Create Features</h4>
+<p>Create geometric features for alignment, measurement, and inspection from the CAD model, the scan model, or existing features.</p>
+<p>6.2.1 Supported Feature Types</p>
+<div><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basic features</td>
+<td>Point, line, plane</td>
+</tr>
+<tr>
+<td>Profile features</td>
+<td>Circle, ellipse, rectangle, polygon, slot, surface</td>
+</tr>
+<tr>
+<td>Revolved features</td>
+<td>Cylinder, sphere, cone</td>
+</tr>
+</tbody>
+</table></div>
+<p>A feature belongs to the model on which it is created. Subsequent alignment, measurement, geometric tolerance, and dimensional deviation can only reference features on the corresponding model, so confirm the target model before creating features.</p>
+<p>6.2.2 Creation Modes and Applicable Models</p>
+<div><table>
+<thead>
+<tr>
+<th>Creation Mode</th>
+<th>Applicable Model</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAD</td>
+<td>CAD model</td>
+<td>Extracts the corresponding geometric element from the CAD model</td>
+</tr>
+<tr>
+<td>Fit</td>
+<td>Scan model</td>
+<td>Fits a geometric feature from a scan mesh region</td>
+</tr>
+<tr>
+<td>Other creation modes</td>
+<td>CAD model, scan model</td>
+<td>Constructs a new feature from existing features or geometric relations</td>
+</tr>
+</tbody>
+</table></div>
+<p>When selecting a creation mode, note the following:</p>
+<ul>
+<li>With CAD, elements can only be selected on the CAD model</li>
+<li>With Fit, mesh regions can only be selected on the scan model</li>
+<li>With other creation modes, features already created on the CAD model or the scan model can be used</li>
+<li>If the creation mode depends on other features, create the dependent features first</li>
+<li>CAD mode is mainly used to extract points, lines, planes, and other geometric elements; revolved features such as circles, cylinders, and spheres are generally obtained from scan data in Fit mode</li>
+</ul>
+<p>The overall workflow is the same for all three modes: select the feature type → select the creation mode → select the object → set the parameters → create. The operation details of each mode are described below.</p>
+<p>6.2.3 CAD Mode</p>
+<p>Extracts geometric elements such as points, lines, or planes from the CAD model</p>
+<p>Operation steps:</p>
+<ol>
+<li>Select Point, Line, or Plane</li>
+<li>Set the creation mode to CAD</li>
+<li>Select the CAD model</li>
+<li>In the 3D view, hover the mouse over the target face; the software automatically recognizes and highlights the face — click to select it</li>
+<li>Check the selected elements in the dialog and rename the feature if necessary</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+</ol>
+<p>Tip: hold Shift to select multiple CAD faces consecutively in the 3D view and create multiple features at once. CAD mode cannot be used on the scan model.</p>
+<p><img alt="044_figure_6-2-1.png" src="images/044_figure_6-2-1.png"/></p>
+<p>Caption: Figure 6-2-1 Creating a plane feature in CAD mode: hovering automatically recognizes and highlights the target face</p>
+<p>6.2.4 Fit Mode</p>
+<p>Selects a target region on the scan mesh and fits the corresponding geometric feature</p>
+<p>Fit mode is commonly used to create fitted points, lines, planes, circles, cylinders, cones, and spheres.</p>
+<p>Before use, import the scan model and confirm that the scan mesh contains a target region that can be fitted.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Select the feature type to create</li>
+<li>Set the creation mode to Fit</li>
+<li>Select the scan model</li>
+<li>Select the target position or region on the scan mesh</li>
+<li>Adjust the mesh selection as needed</li>
+<li>Check the position, orientation, and size of the fitted feature</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+</ol>
+<p>Notes on fitting:</p>
+<ul>
+<li>When fitting a point, select the target position on the scan mesh</li>
+<li>When fitting a line, plane, circle, cylinder, cone, or sphere, select a mesh region that represents the target shape</li>
+<li>The selection should cover the complete target region as far as possible</li>
+<li>Avoid including adjacent surfaces, noise points, or unrelated mesh</li>
+<li>If the fitting result is affected by noise, adjust the fitting parameters (such as the rejection threshold) and fit again</li>
+</ul>
+<p>Fitted features can be used for Manual Alignment, 3-2-1 Alignment, datum and coordinate system creation, basic measurement, geometric tolerance evaluation, dimensional deviation, and feature projection.</p>
+<p><img alt="045_figure_6-2-2.png" src="images/045_figure_6-2-2.png"/></p>
+<p>Caption: Figure 6-2-2 Select the fitting region on the scan mesh</p>
+<p><img alt="046_figure_6-2-3.png" src="images/046_figure_6-2-3.png"/></p>
+<p>Caption: Figure 6-2-3 The fitted feature</p>
+<p>6.2.5 Other Creation Modes</p>
+<p>Constructs new features on the CAD model or the scan model from existing features or geometric relations</p>
+<p>This mode can use features on the CAD model or features on the scan model, but the dependent features must be created in advance.</p>
+<p>Common construction methods:</p>
+<div><table>
+<thead>
+<tr>
+<th>Construction Method</th>
+<th>Description</th>
+<th>Typical Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intersection of two features</td>
+<td>Constructs an intersection line or point from two planes or lines</td>
+<td>Extracting parting lines and edges</td>
+</tr>
+<tr>
+<td>Midpoint / endpoint</td>
+<td>Derives a feature point from an existing line or circle</td>
+<td>Establishing alignment locating points</td>
+</tr>
+<tr>
+<td>Offset</td>
+<td>Generates an offset feature at a specified distance from a plane or line</td>
+<td>Building inspection datum planes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Select the feature type to create</li>
+<li>Select the corresponding construction mode</li>
+<li>Select the dependent features in order</li>
+<li>Set parameters such as direction, position, or offset</li>
+<li>Check the feature preview</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+</ol>
+<p>If an object cannot be selected, check whether the dependent features have been created and whether the feature type and selection order meet the requirements of the current construction mode.</p>
+<p><img alt="047_figure_6-2-4.png" src="images/047_figure_6-2-4.png"/></p>
+<p>Caption: Figure 6-2-4 Create a line from two points</p>
+<p><img alt="048_figure_6-2-5.png" src="images/048_figure_6-2-5.png"/></p>
+<p>Caption: Figure 6-2-5 Create a plane from a point and a direction</p>
+<p>6.2.6 Feature Management</p>
+<p>Created features are listed under Geometric Features in the project tree and can be renamed, centered, hidden, or deleted. After selecting multiple features at the same level, right-click and select Group to build a group.</p>
+<p><img alt="049_figure_6-2-6.png" src="images/049_figure_6-2-6.png"/></p>
+<p>Caption: Figure 6-2-6 Project tree context menu: centered, hidden, and deleted</p>
+<p><img alt="050_figure_6-2-7.png" src="images/050_figure_6-2-7.png"/></p>
+<p>Caption: Figure 6-2-7 Build a group after selecting multiple items</p>
+<p><img alt="051_figure_6-2-8.png" src="images/051_figure_6-2-8.png"/></p>
+<p>Caption: Figure 6-2-8 Grouping result</p>
+<h4> 6.3 Datum and Coordinates</h4>
+<p>6.3.1 Datum</p>
+<p>A datum is the reference used in geometric tolerances to determine the orientation and position of a geometric feature. The selection and order of datums directly determine the evaluation result.</p>
+<p>6.3.1.1 Datum Composition</p>
+<p>A datum is composed of features such as points, lines, and planes. The features used to construct a datum must first be generated through Create Features. The composition and applicability of datums are listed below.</p>
+<p>Type	Composition	Applicability<br/>
+Single datum	One feature, such as a plane, a line, a point, or a circle	When the drawing specifies only one datum<br/>
+Multiple datums	2–3 features, such as line-plane, plane-plane, or a combination of three planes	When the drawing specifies multiple datums with a defined order<br/>
+Compound datum	Multiple features of the same type or related features selected in the same input box	When the same datum is composed of multiple features on the drawing</p>
+<p>6.3.1.2 Rules</p>
+<ul>
+<li>Feature selection: a datum constructed from non-fitted features (for example, mesh data taken directly) can participate in geometric tolerance calculations, but the evaluation result does not conform to geometric tolerance specifications and is for self-check reference only.</li>
+<li>Feature dependency: if an upstream feature is modified, the datum must be rebuilt, and the geometric tolerance results that reference the datum must be recalculated.</li>
+<li>Priority order: among multiple datums, the first datum is the primary datum; the parallelism or perpendicularity of the second and third datums is subordinate to the primary datum. The datum order must match the drawing; a different order gives a different evaluation result for the same workpiece.</li>
+<li>Constraint method: the first datum is created independently; the second datum is created under the constraint of the first datum; the third datum is created within the system formed by the first and second datums.</li>
+<li>Degrees of freedom: a datum point or datum circle constrains 3 translational degrees of freedom; a datum line or axis constrains 4 degrees of freedom (2 translational and 2 rotational); a datum plane constrains 3 degrees of freedom (1 translational and 2 rotational).</li>
+<li>Redundant constraints are ineffective: adding more datums after the degrees of freedom are fully constrained is a redundant constraint and does not improve evaluation reliability.</li>
+</ul>
+<p>6.3.1.3 Creating a Datum</p>
+<ul>
+<li>Typical use: geometric tolerances that require judging the orientation and position of geometric features, or building a datum system according to a CAD drawing.</li>
+<li>Constraint basis: point, line, and plane features, input in the datum order specified on the drawing.</li>
+<li>Prerequisites: the required point, line, plane, or cylinder features have been constructed on the model; fitted features should be used to construct the datum.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Datum;</li>
+<li>Select features into Datum 1, Datum 2, and Datum 3. You can click a feature in the view to fill it in automatically, or select an existing feature from the drop-down list;</li>
+<li>Click Create to generate the datum.</li>
+</ol>
+<p>Note: the software filters the input features according to the datum creation rules above and adopts only the features that meet the rules; other features do not participate in the creation.</p>
+<p><img alt="052_figure_6-3-1.png" src="images/052_figure_6-3-1.png"/></p>
+<p>Caption: Figure 6-3-1 Create a fitted cylinder on the scan model</p>
+<p><img alt="053_figure_6-3-2.png" src="images/053_figure_6-3-2.png"/></p>
+<p>Caption: Figure 6-3-2 Select a fitted cylinder that meets the datum rules as an axis datum</p>
+<p><img alt="054_figure_6-3-3.png" src="images/054_figure_6-3-3.png"/></p>
+<p>Caption: Figure 6-3-3 Use the axis datum to measure the geometric tolerance (total runout) of the fitted cylinder</p>
+<p>6.3.2 Coordinate System</p>
+<p>A coordinate system is a reference coordinate system with a specified axis orientation and origin. It supports the coordinate transformation and evaluation of geometric features, as well as coordinate system alignment of models.</p>
+<p>6.3.2.1 Coordinate System Composition</p>
+<p>A coordinate system is constructed from point, line, and plane features according to rules. Two construction methods are available: plane-line-point and line-line-point. The input features must be constructed in advance.</p>
+<div><table>
+<thead>
+<tr>
+<th>Construction Method</th>
+<th>Input Features</th>
+<th>Axis Rule</th>
+<th>Applicability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plane-line-point</td>
+<td>1 plane, 1 line, 1 point</td>
+<td>Taking Z-Y-X as an example: the plane defines the Z direction, the cross product of the plane and the line defines the Y direction, and the X axis passes through the point</td>
+<td>Preferred when a reliable plane exists</td>
+</tr>
+<tr>
+<td>Line-line-point</td>
+<td>2 lines, 1 point</td>
+<td>Taking Z-Y as an example: the first line defines the Z direction, the cross product of the first and second lines defines the Y direction, and the origin is located at the point</td>
+<td>Used when no reliable plane exists</td>
+</tr>
+</tbody>
+</table></div>
+<p>6.3.2.2 Rules</p>
+<ul>
+<li>Feature selection: construct the features first, then the coordinate system. The two lines must not be parallel or coincident; otherwise the cross product direction cannot be determined.</li>
+<li>Axis constraint: if the axis orientation is opposite to the CAD drawing or the fixture clamping direction, adjust the construction rule instead of rotating the model.</li>
+<li>Feature dependency: if an upstream feature is modified, the coordinate system must be rebuilt, and the registration and measurement that reference it must be recalculated.</li>
+</ul>
+<p>6.3.2.3 Creating a Coordinate System</p>
+<p>Plane-Line-Point</p>
+<ul>
+<li>Typical use: the workpiece has clear plane, line, and point features from which the coordinate system can be determined.</li>
+<li>Constraint basis: 1 plane, 1 line, 1 point.</li>
+<li>Prerequisites: the three features above have been constructed; the point can also be constructed as a temporary point by point picking.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Create Coordinate System in the construction bar and select From Plane-Line-Point;</li>
+<li>In the 3D view, select the existing point, line, and plane geometric features, or select them from the drop-down list in the dialog;</li>
+<li>Set the rule in the auxiliary parameters to define the arrangement of the X, Y, and Z axes;</li>
+<li>Click Create to generate the coordinate system.</li>
+</ol>
+<p><img alt="055_figure_6-3-4.png" src="images/055_figure_6-3-4.png"/></p>
+<p>Caption: Figure 6-3-4 Construct the point, line, and plane features required for the coordinate system</p>
+<p><img alt="056_figure_6-3-5.png" src="images/056_figure_6-3-5.png"/></p>
+<p>Caption: Figure 6-3-5 Select the constructed point, line, and plane features</p>
+<p><img alt="057_figure_6-3-6.png" src="images/057_figure_6-3-6.png"/></p>
+<p>Caption: Figure 6-3-6 Plane-line-point coordinate system created</p>
+<p>Line-Line-Point</p>
+<ul>
+<li>Typical use: the workpiece has no reliable plane, or two axes are needed to determine the orientation.</li>
+<li>Constraint basis: 2 lines and 1 point; the two lines must not be parallel or coincident.</li>
+<li>Prerequisites: two lines and one point have been constructed; the point can be constructed by point picking.</li>
+</ul>
+<p>Steps:</p>
+<ol>
+<li>Click Create Coordinate System and select From Line-Line-Point;</li>
+<li>In the 3D view, select the existing point and two lines, or select them from the drop-down list in the dialog;</li>
+<li>Set the rule in the auxiliary parameters to define the arrangement of the X, Y, and Z axes;</li>
+<li>Click Create to generate the coordinate system.</li>
+</ol>
+<p><img alt="058_figure_6-3-7.png" src="images/058_figure_6-3-7.png"/></p>
+<p>Caption: Figure 6-3-7 Construct the two lines and one point required for the coordinate system</p>
+<p><img alt="059_figure_6-3-8.png" src="images/059_figure_6-3-8.png"/></p>
+<p>Caption: Figure 6-3-8 Select the constructed two lines and one point</p>
+<p><img alt="060_figure_6-3-9.png" src="images/060_figure_6-3-9.png"/></p>
+<p>Caption: Figure 6-3-9 Line-line-point coordinate system created</p>
+<h4> 6.4 Basic Measurement</h4>
+<p>Basic Measurement includes Angle Measurement, Measure Length, and Measure Radial Distance. For information on selecting measurement targets, see 6.1 "Selecting Measurement Targets".</p>
+<p>6.4.1 Angle Measurement</p>
+<p>Measures the angle formed by point, line, and plane features</p>
+<p>Click the Angle Measurement drop-down and select one of the following methods according to the measurement object:</p>
+<div><table>
+<thead>
+<tr>
+<th>Measurement Method</th>
+<th>Measurement Object</th>
+<th>Required Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three-Point Angle</td>
+<td>The angle formed by a vertex and two end points</td>
+<td>3 points</td>
+</tr>
+<tr>
+<td>Angle Between Two Lines</td>
+<td>The angle between two lines or axes</td>
+<td>2 lines</td>
+</tr>
+<tr>
+<td>Angle Between Two Planes</td>
+<td>The angle between two planes</td>
+<td>2 planes</td>
+</tr>
+<tr>
+<td>Angle Between a Line and a Plane</td>
+<td>The angle between a line and a plane</td>
+<td>1 line + 1 plane</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Click the Angle Measurement drop-down and select a measurement method</li>
+<li>Select the corresponding point, line, or plane features as prompted</li>
+<li>View the angle value and direction</li>
+</ol>
+<p>Notes for each method:</p>
+<ul>
+<li>Three-Point Angle: select in the order "vertex → end point 1 → end point 2"</li>
+<li>Angle Between Two Lines: the two lines may be non-intersecting; the software calculates the angle from their direction vectors</li>
+<li>Angle Between Two Planes: the measured value is the angle between the two plane normals; note the difference from a dihedral angle</li>
+<li>Angle Between a Line and a Plane: the result is 0° when the line is parallel to the plane</li>
+</ul>
+<p>Tip: measurement targets can be existing features, or point features created quickly with Shift during selection; see "Selecting Measurement Targets".</p>
+<p><img alt="061_figure_6-4-1.png" src="images/061_figure_6-4-1.png"/></p>
+<p>Caption: Figure 6-4-1 Three-Point Angle</p>
+<p><img alt="062_figure_6-4-2.png" src="images/062_figure_6-4-2.png"/></p>
+<p>Caption: Figure 6-4-2 Angle Between Two Lines</p>
+<p><img alt="063_figure_6-4-3.png" src="images/063_figure_6-4-3.png"/></p>
+<p>Caption: Figure 6-4-3 Angle Between Two Planes</p>
+<p><img alt="064_figure_6-4-4.png" src="images/064_figure_6-4-4.png"/></p>
+<p>Caption: Figure 6-4-4 Angle Between a Line and a Plane</p>
+<h5> 6.4.2 Measure Length</h5>
+<p>Measures the distance between point, line, and plane features</p>
+<p>Click the Measure Length drop-down and select one of the following methods according to the measurement object:</p>
+<p>Measurement Method	Measurement Object	Required Features<br/>
+Distance Between Two Points	The distance between two points	2 points<br/>
+Distance from Point to Straight Line	The perpendicular distance from a point to a line	1 point + 1 line<br/>
+Distance from Point to Plane	The distance from a point to a plane	1 point + 1 plane<br/>
+Distance Between Two Straight Lines	The distance between two lines	2 lines<br/>
+Distance from Straight Line to Plane	The distance from a line to a plane	1 line + 1 plane<br/>
+Distance Between Planes	The distance between two planes	2 planes<br/>
+Maximum Distance Between Planes	The maximum distance between two planes	2 planes</p>
+<p>Operation steps:</p>
+<ol>
+<li>Click the Measure Length drop-down and select a measurement method</li>
+<li>Select the corresponding point, line, or plane features as prompted</li>
+<li>View the measurement value</li>
+</ol>
+<p>Notes for each method:</p>
+<ul>
+<li>Distance Between Two Points: directly measures the spatial distance between two point features</li>
+<li>Distance from Point to Straight Line: the result is the length of the perpendicular segment from the point to the line; the point does not need to lie on the line</li>
+<li>Distance from Point to Plane: the result is the distance from the point to the plane along the plane normal</li>
+<li>Distance Between Two Straight Lines: applicable to parallel or skew lines; the distance is 0 for intersecting lines</li>
+<li>Distance from Straight Line to Plane: meaningful only when the line is parallel to the plane; the result is the distance from a point on the line to the plane</li>
+<li>Distance Between Planes: applicable to parallel planes; the result is the normal distance</li>
+<li>Maximum Distance Between Planes: applicable to non-parallel or partially overlapping planes; the result is the maximum distance between the two planes within the selected range</li>
+</ul>
+<p>Tip: measurement targets can be existing features, or point features created quickly with Shift during selection; see "Selecting Measurement Targets".</p>
+<p><img alt="065_figure_6-4-5.png" src="images/065_figure_6-4-5.png"/></p>
+<p>Caption: Figure 6-4-5 Distance Between Two Points</p>
+<p><img alt="066_figure_6-4-6.png" src="images/066_figure_6-4-6.png"/></p>
+<p>Caption: Figure 6-4-6 Distance from Point to Straight Line</p>
+<p><img alt="067_figure_6-4-7.png" src="images/067_figure_6-4-7.png"/></p>
+<p>Caption: Figure 6-4-7 Distance from Point to Plane</p>
+<p><img alt="068_figure_6-4-8.png" src="images/068_figure_6-4-8.png"/></p>
+<p>Caption: Figure 6-4-8 Distance Between Two Straight Lines</p>
+<p><img alt="069_figure_6-4-9.png" src="images/069_figure_6-4-9.png"/></p>
+<p>Caption: Figure 6-4-9 Distance from Straight Line to Plane</p>
+<p><img alt="070_figure_6-4-10.png" src="images/070_figure_6-4-10.png"/></p>
+<p>Caption: Figure 6-4-10 Distance Between Planes</p>
+<p><img alt="071_figure_6-4-11.png" src="images/071_figure_6-4-11.png"/></p>
+<p>Caption: Figure 6-4-11 Maximum Distance Between Planes</p>
+<p>6.4.3 Measure Radial Distance</p>
+<p>Measures the radius or diameter of circle, sphere, and cylinder features</p>
+<p>Click the Measure Radial Distance drop-down and select one of the following methods according to the measured feature:</p>
+<div><table>
+<thead>
+<tr>
+<th>Measurement Method</th>
+<th>Measured Feature</th>
+<th>Measurement Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Circle Radial Measurement</td>
+<td>Circle</td>
+<td>Radius / diameter</td>
+</tr>
+<tr>
+<td>Sphere Radial Measurement</td>
+<td>Sphere</td>
+<td>Radius / diameter</td>
+</tr>
+<tr>
+<td>Cylindrical Radial Measurement</td>
+<td>Cylinder</td>
+<td>Radius / diameter</td>
+</tr>
+</tbody>
+</table></div><div>
+Operation steps:
+</div><ol>
+<li>Click the Measure Radial Distance drop-down and select the method that matches the measured feature type</li>
+<li>Select the corresponding circle, sphere, or cylinder feature</li>
+<li>Select radius or diameter output</li>
+<li>View the measurement value</li>
+</ol>
+<p>Notes for each method:</p>
+<ul>
+<li>Circle Radial Measurement: applicable to planar circles or cross-sectional circles</li>
+<li>Sphere Radial Measurement: applicable to spherical features; the result is the sphere radius or diameter</li>
+<li>Cylindrical Radial Measurement: applicable to cylindrical features. When only part of the cylinder is fitted or the scan data is incomplete, the diameter result is affected by fitting quality; confirm that the fitting region covers the complete cylindrical surface</li>
+</ul>
+<p>Tip: measurement targets can be existing features, or point features created quickly with Shift during selection; see "Selecting Measurement Targets".</p>
+<p><img alt="072_figure_6-4-12.png" src="images/072_figure_6-4-12.png"/></p>
+<p>Caption: Figure 6-4-12 Circle Radial Measurement</p>
+<p><img alt="073_figure_6-4-13.png" src="images/073_figure_6-4-13.png"/></p>
+<p>Caption: Figure 6-4-13 Sphere Radial Measurement</p>
+<p><img alt="074_figure_6-4-14.png" src="images/074_figure_6-4-14.png"/></p>
+<p>Caption: Figure 6-4-14 Cylindrical Radial Measurement</p>
+<h5> 6.5 Geometric Tolerance</h5>
+<p>Uses existing geometric features to evaluate form, orientation, location, or runout deviations</p>
+<p>Geometric tolerances include:</p>
+<div><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Tolerance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Form tolerance</td>
+<td>Flatness, cylindricity, circularity, straightness</td>
+</tr>
+<tr>
+<td>Orientation tolerance</td>
+<td>Parallelism, perpendicularity, angularity</td>
+</tr>
+<tr>
+<td>Location tolerance</td>
+<td>Coaxiality, position, symmetry</td>
+</tr>
+<tr>
+<td>Runout tolerance</td>
+<td>Circular runout, total runout</td>
+</tr>
+<tr>
+<td>Profile tolerance</td>
+<td>Profile of a surface</td>
+</tr>
+</tbody>
+</table></div>
+<p>6.5.1 General Workflow</p>
+<p>All tolerance dialogs share the same structure and are divided into the following areas:</p>
+<div><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>Tolerance name; automatically numbered as "tolerance name + serial number" by default and editable</td>
+</tr>
+<tr>
+<td>Geometric Parameters</td>
+<td>Select the measured feature, scan model, datum (displayed only for tolerances that require a datum), and direction (optional)</td>
+</tr>
+<tr>
+<td>Auxiliary Parameters</td>
+<td>Tolerance value, i.e., the tolerance zone width</td>
+</tr>
+<tr>
+<td>Text Parameters</td>
+<td>Theoretical values such as design perspective, design size, and design radius; entity requirements; and the upper and lower limits of the dimensional tolerance. Provided only for some tolerances and used for annotations in the inspection report</td>
+</tr>
+<tr>
+<td>Professional Parameters</td>
+<td>Advanced options, collapsed by default</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Click the corresponding tolerance icon to open the dialog</li>
+<li>Rename the tolerance if necessary</li>
+<li>Select the measured feature</li>
+<li>Select the scan model</li>
+<li>For tolerances that require a datum, select the datum; set the direction when available</li>
+<li>Set the tolerance value</li>
+<li>Fill in the theoretical values (design perspective, design size, etc.) and the upper and lower limits of the dimensional tolerance as required</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+</ol>
+<h5> 6.5.2 Parameter Differences Between Tolerances</h5>
+<div><table>
+<thead>
+<tr>
+<th>Tolerance</th>
+<th>Typical Measured Feature</th>
+<th>Datum</th>
+<th>Specific Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flatness</td>
+<td>Plane</td>
+<td>Not required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Straightness</td>
+<td>Line or axis</td>
+<td>Not required</td>
+<td>Calculation type: axis straightness / plain line straightness</td>
+</tr>
+<tr>
+<td>Circularity</td>
+<td>Circle or cylinder cross-section</td>
+<td>Not required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Cylindricity</td>
+<td>Cylinder</td>
+<td>Not required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Profile of a Surface</td>
+<td>Surface</td>
+<td>Not required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Parallelism</td>
+<td>Plane, line, or axis</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Perpendicularity</td>
+<td>Plane, line, or axis</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Angularity</td>
+<td>Plane, line, or axis</td>
+<td>Required</td>
+<td>Design perspective</td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Point, circle, slot, or axis</td>
+<td>Required</td>
+<td>Design size</td>
+</tr>
+<tr>
+<td>Coaxiality</td>
+<td>Axis</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Symmetry</td>
+<td>Center plane or center line</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Circular Runout</td>
+<td>Surface of revolution</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Total Runout</td>
+<td>Surface of revolution</td>
+<td>Required</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>Apart from the differences listed above, the dialog fields and operation steps of each tolerance are identical to the general workflow.</p>
+<p>6.5.3 Key Points</p>
+<ul>
+<li>Measured features and datums must be created beforehand through Create Features and Create Datum; features on the scan model can be created in Fit mode</li>
+<li>Orientation tolerances (parallelism, perpendicularity, angularity), location tolerances (position, coaxiality, symmetry), and runout tolerances require a datum; otherwise they cannot be created</li>
+<li>Theoretical values (design perspective, design size, design radius) define the ideal position of the measured element and must be filled in according to the drawing</li>
+<li>The upper and lower limits of the dimensional tolerance define the acceptable dimensional range shown in the inspection report and are a different judgment condition from the tolerance value (the geometric tolerance zone)</li>
+</ul>
+<p>6.5.4 Flatness</p>
+<p>Checks the flatness of a planar surface</p>
+<ul>
+<li>Measured feature: plane; no datum required</li>
+<li>Typical use: flatness inspection of flange sealing faces, mounting surfaces, and joint faces</li>
+<li>Key point: when selecting a fitted plane, cover the complete measured surface as far as possible; incomplete scan data or noise directly amplifies the flatness error — adjust the selection and fit again if necessary</li>
+</ul>
+<p>6.5.5 Cylindricity</p>
+<p>Checks the form deviation of the entire cylindrical surface</p>
+<ul>
+<li>Measured feature: cylinder; no datum required</li>
+<li>Typical use: cylindricity inspection of shaft parts and hole features</li>
+<li>Key point: cylindricity is the most sensitive to fitting quality — the selection should cover the complete cylindrical surface and avoid a narrow strip only; results may be clearly distorted when the scan data is incomplete</li>
+</ul>
+<p>6.5.6 Circularity</p>
+<p>Checks whether the circular profile is close to a true circle</p>
+<ul>
+<li>Measured feature: circle or cylinder cross-section circle; no datum required</li>
+<li>Typical use: circularity inspection of bearing seats and sealing groove cross-sections</li>
+<li>Key point: when fitting a circle, the selection should lie on the same cross-section; selecting across sections introduces additional form error</li>
+</ul>
+<p>6.5.7 Straightness</p>
+<p>Checks the bending deviation of a line or axis</p>
+<ul>
+<li>Measured feature: line or axis; no datum required</li>
+<li>Specific parameter: the calculation type is either axis straightness or plain line straightness, selected according to the inspection requirement</li>
+<li>Typical use: straightness inspection of guide rails and long shaft axes</li>
+<li>Key point: for axis straightness, the measured feature should be a fitted axis; for plain line straightness, the selection should follow the direction of the generatrix</li>
+</ul>
+<p>6.5.8 Parallelism</p>
+<p>Checks whether the measured feature remains parallel to the reference datum</p>
+<ul>
+<li>Measured feature: plane, line, or axis; datum required</li>
+<li>Typical use: parallelism inspection of a slider guide surface relative to a rail datum plane</li>
+<li>Key point: create the datum in Create Datum first; the geometric types of the measured feature and the datum should match (plane to plane, line to line)</li>
+</ul>
+<p>6.5.9 Perpendicularity</p>
+<p>Checks whether the measured feature remains perpendicular to the reference datum</p>
+<ul>
+<li>Measured feature: plane, line, or axis; datum required</li>
+<li>Typical use: perpendicularity inspection of a mounting face relative to a base plane</li>
+<li>Key point: the direction setting affects the distribution direction of the tolerance zone; specify the direction when necessary. If the result is abnormal, check the datum selection and direction setting first</li>
+</ul>
+<p>6.5.10 Angularity</p>
+<p>Checks the orientation deviation between the measured feature and the reference datum</p>
+<ul>
+<li>Measured feature: plane, line, or axis; datum required</li>
+<li>Specific parameter: design perspective, filled in according to the angle on the drawing</li>
+<li>Typical use: angular deviation inspection of inclined surfaces and inclined holes relative to a datum plane or datum axis</li>
+<li>Key point: the design perspective is the ideal angle between the measured element and the datum and must be filled in according to the drawing; the tolerance value defines the allowable deviation from this angle</li>
+</ul>
+<p>6.5.11 Coaxiality</p>
+<p>Checks whether the measured axis and the reference axis remain on the same center axis</p>
+<ul>
+<li>Measured feature: axis; datum required</li>
+<li>Typical use: coaxiality inspection between shaft sections of a stepped shaft and within flange hole groups</li>
+<li>Key point: both the measured axis and the datum axis must be obtained from features such as fitted cylinders; the fitting region should cover the complete surface of revolution, otherwise the axis orientation deviation affects the evaluation result</li>
+</ul>
+<p>6.5.12 Position</p>
+<p>Checks the deviation of the measured feature from its theoretical position</p>
+<ul>
+<li>Measured feature: point, circle, slot, or axis; datum required</li>
+<li>Specific parameter: design size, i.e., the theoretical position parameter of the measured element</li>
+<li>Typical use: position inspection of hole groups and mounting holes relative to the datum system</li>
+<li>Key point: fill in the design size according to the drawing; when multiple datums are required, select the primary, secondary, and tertiary datums in the drawing order</li>
+</ul>
+<p>6.5.13 Symmetry</p>
+<p>Checks whether the measured feature remains symmetric about the reference center plane or center line</p>
+<ul>
+<li>Measured feature: center plane or center line; datum required</li>
+<li>Typical use: symmetry inspection of keyways and symmetric structures</li>
+<li>Key point: a center plane or center line feature must be constructed first (it can be constructed from existing features using other creation modes)</li>
+</ul>
+<p>6.5.14 Circular Runout</p>
+<p>Checks the runout deviation of a single cross-section of a surface of revolution relative to the datum axis</p>
+<ul>
+<li>Measured feature: surface of revolution (cylinder, cone, revolved surface); datum (datum axis) required</li>
+<li>Typical use: radial runout inspection of a single cross-section of shaft parts</li>
+<li>Key point: create the datum axis first; each cross-section must be evaluated separately — use Total Runout for overall runout evaluation</li>
+</ul>
+<p>6.5.15 Total Runout</p>
+<p>Checks the overall runout deviation of a surface of revolution relative to the datum axis</p>
+<ul>
+<li>Measured feature: surface of revolution (cylinder, cone, revolved surface); datum (datum axis) required</li>
+<li>Typical use: overall runout inspection of the entire cylindrical surface of shaft parts relative to the datum axis</li>
+<li>Key point: the difference from circular runout is the evaluation scope — total runout evaluates the entire surface rather than a single cross-section; the more complete the fitting region, the more accurately the result reflects the true runout</li>
+</ul>
+<p>6.5.16 Profile of a Surface</p>
+<p>Checks the deviation between the actual surface and the reference shape</p>
+<ul>
+<li>Measured feature: surface</li>
+<li>Typical use: profile deviation inspection of free-form surfaces and molded surfaces relative to the theoretical CAD surface</li>
+<li>Key point: the measured surface should be obtained from scan data in Fit mode, and the selection must cover the complete profile surface; the result can be read together with the overall deviation color map</li>
+</ul>
+<h4> 6.6 Projection</h4>
+<p>Projects features from the reference model onto the scan model to establish the correspondence between reference features and scan features</p>
+<p>Projection solves the following problem: a one-to-one association must be established between a reference feature (a point, line, or plane on the CAD model) and the actual surface of the scan model so that RPS Alignment, Dimensional Deviation, and other functions can reference the feature pair. The software provides two projection methods:</p>
+<div><table>
+<thead>
+<tr>
+<th>Projection Method</th>
+<th>Source of the Scan Feature</th>
+<th>Applicability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Associated Projection</td>
+<td>The user has already created the feature on the scan model and specifies the correspondence during projection</td>
+<td>Fitted features are already available on the scan model, or the correspondence must be controlled precisely</td>
+</tr>
+<tr>
+<td>Best-Fit Projection</td>
+<td>The software automatically fits and generates the feature on the scan data from the reference feature</td>
+<td>Only the reference model needs features; manual operations should be minimized for efficiency</td>
+</tr>
+</tbody>
+</table></div>
+<p>Common prerequisites for both methods:</p>
+<ul>
+<li>Model alignment is complete — the projection result depends on alignment accuracy, and alignment deviations are passed directly to the projected features</li>
+<li>The reference feature has been created on the reference model (in CAD mode)</li>
+<li>For Associated Projection, the corresponding scan feature has also been created on the scan model in advance (in Fit mode)</li>
+</ul>
+<p>6.6.1 Associated Projection</p>
+<p>Associates a reference feature with an existing corresponding feature on the scan model</p>
+<p>Dialog parameters:</p>
+<div><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>Projection name; automatically numbered as "Associated Projection + serial number" by default and editable</td>
+</tr>
+<tr>
+<td>Reference Geometry</td>
+<td>Select the reference feature on the reference model</td>
+</tr>
+<tr>
+<td>Scan Geometry</td>
+<td>Select the corresponding feature already created on the scan model</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Create the reference feature on the reference model in CAD mode</li>
+<li>Create the corresponding scan feature on the scan model in Fit mode</li>
+<li>Click Associated Projection to open the dialog</li>
+<li>Select the reference feature</li>
+<li>Select the scan feature</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+<li>Check the projection result in the project tree</li>
+</ol>
+<p>Key points:</p>
+<ul>
+<li>The reference feature and the scan feature must be located at the same structural position of the part and must be of the same geometric type (line to line, circle to circle, plane to plane)</li>
+<li>Associated Projection does not refit the scan feature; the quality of the scan feature depends on the earlier fitting selection. If the fit is inaccurate, correct the scan feature first and then associate again</li>
+<li>If the two features are of mismatched types or their positions deviate too much, the association cannot be established</li>
+</ul>
+<p><img alt="075_figure_6-6-1.png" src="images/075_figure_6-6-1.png"/></p>
+<p>Caption: Figure 6-6-1 Construct a plane feature on the reference model</p>
+<p><img alt="076_figure_6-6-2.png" src="images/076_figure_6-6-2.png"/></p>
+<p>Caption: Figure 6-6-2 Construct a plane feature on the scan model</p>
+<p><img alt="077_figure_6-6-3.png" src="images/077_figure_6-6-3.png"/></p>
+<p>Caption: Figure 6-6-3 Select the two features to be associated</p>
+<p><img alt="078_figure_6-6-4.png" src="images/078_figure_6-6-4.png"/></p>
+<p>Caption: Figure 6-6-4 Result after associated projection</p>
+<p>6.6.2 Best-Fit Projection</p>
+<p>Projects the reference feature onto the scan model and automatically fits the corresponding scan feature</p>
+<p>Dialog parameters:</p>
+<div><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>Projection name; automatically numbered as "Best-Fit Projection + serial number" by default and editable</td>
+</tr>
+<tr>
+<td>Reference Geometry</td>
+<td>Select the reference feature on the reference model</td>
+</tr>
+<tr>
+<td>Scan Model</td>
+<td>Select the scan model</td>
+</tr>
+<tr>
+<td>Use fixed distance</td>
+<td>When selected, the fitting search range is limited to a fixed distance, and the distance value is entered on the right; when cleared, the software determines the search range automatically</td>
+</tr>
+<tr>
+<td>Maximum Normal Vector Angle</td>
+<td>The maximum deviation angle allowed between the normal of the scan surface participating in the fit and the normal of the reference feature; the default is 20°</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Complete model alignment</li>
+<li>Create the reference feature on the reference model in CAD mode</li>
+<li>Click Best-Fit Projection to open the dialog</li>
+<li>Select the reference feature</li>
+<li>Select the scan model</li>
+<li>Select Use fixed distance and set the distance value as needed, or adjust Maximum Normal Vector Angle</li>
+<li>Click Create to complete the current creation and continue creating, or click Create&amp;Close to create and close the dialog</li>
+<li>Check the automatically generated scan feature and confirm that its position, orientation, and size are as expected</li>
+</ol>
+<p>Key points:</p>
+<ul>
+<li>After selecting Use fixed distance, a distance value that is too small may miss the actual surface, while a value that is too large may include adjacent structures in the fit; clear the option if the position accuracy is reliable</li>
+<li>Maximum Normal Vector Angle filters out scan surfaces whose orientation deviates too much from the reference feature, preventing the fit from locking onto adjacent inclined surfaces; if the result leans toward a neighboring structure, reduce the angle</li>
+<li>The fitted scan feature is listed under Geometric Features in the project tree and can be referenced by later inspections like a manually created feature</li>
+<li>If the fitting result is unsatisfactory, adjust the parameters above and run Best-Fit Projection again</li>
+</ul>
+<p><img alt="079_figure_6-6-5.png" src="images/079_figure_6-6-5.png"/></p>
+<p>Caption: Figure 6-6-5 Create a feature on the reference model</p>
+<p><img alt="080_figure_6-6-6.png" src="images/080_figure_6-6-6.png"/></p>
+<p>Caption: Figure 6-6-6 Select the feature for Best-Fit Projection</p>
+<p><img alt="081_figure_6-6-7.png" src="images/081_figure_6-6-7.png"/></p>
+<p>Caption: Figure 6-6-7 Result after best-fit projection</p>
+<p>6.6.3 Managing and Using Projection Results</p>
+<p>After projection, an association is formed between the reference feature and the scan feature. It can be used for:</p>
+<ul>
+<li>RPS Alignment — optimizing the model alignment result by constraining the associated features</li>
+<li>Dimensional Deviation — selecting the associated feature pair directly and comparing the nominal and actual values</li>
+<li>Geometric tolerance — using the projected scan feature as the measured feature</li>
+</ul>
+<p>Maintaining the projection relation:</p>
+<ul>
+<li>Projection results are displayed in the project tree and can be hidden or deleted individually</li>
+<li>Deleting a projection only removes the association between the two features; the features themselves are not deleted</li>
+<li>After a projection is removed or modified, the alignments and inspections that reference it must be re-executed</li>
+<li>After model alignment is adjusted or the scan feature is refitted, the existing projection relation may become invalid and must be re-projected</li>
+</ul>
+<p>6.7 Template Inspection</p>
+<p>Saves a completed inspection workflow as a template and automatically runs the same inspection on parts of the same type</p>
+<p>Template Inspection is intended for repeatedly running the same inspection workflow on parts of the same type. After the first inspection is complete, save the model alignment, geometric features, projections, measurements, and geometric tolerances as a template; when inspecting a new part of the same type, run Template Inspection to reproduce the entire workflow automatically without repeating each step.</p>
+<p>Template Inspection includes two functions:</p>
+<div><table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+<th>When to Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Save as Template</td>
+<td>Saves the inspection content of the current project as a template file</td>
+<td>After the first inspection is complete and all inspection content is confirmed</td>
+</tr>
+<tr>
+<td>Template Inspection</td>
+<td>Creates a new project and runs the inspection automatically with the template</td>
+<td>When inspecting a new part of the same type</td>
+</tr>
+</tbody>
+</table></div>
+<p>6.7.1 Save as Template</p>
+<p>Saves the completed inspection content of the current project as a reusable template file</p>
+<p>Dialog parameters:</p>
+<div><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Path</td>
+<td>Save path of the template file; defaults to the temporary folder in the software installation directory and can be changed by clicking the folder icon on the right</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Template name; must be entered manually</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Complete the first inspection and confirm that the model alignment, geometric features, projections, measurements, and geometric tolerances are complete</li>
+<li>Click Save as Template</li>
+<li>Set the template save path</li>
+<li>Enter the template name</li>
+<li>Click OK to save</li>
+</ol>
+<p>Key points:</p>
+<ul>
+<li>Confirm that the inspection content of the current project is complete before saving — unfinished inspection items have no results in the template, and no such results are produced when the template is applied</li>
+<li>Templates are related to the part type and structure; name templates after the part for easier retrieval</li>
+<li>The default path is located in the software installation directory. Change it to a dedicated data directory to manage template files centrally and avoid losing them when the software is updated or uninstalled</li>
+</ul>
+<p><img alt="082_figure_6-7-1.png" src="images/082_figure_6-7-1.png"/></p>
+<p>Caption: Figure 6-7-1 Save inspection template</p>
+<p>6.7.2 Template Inspection</p>
+<p>Creates a new inspection project, selects the inspection template and the detected model, and automatically runs the inspection workflow in the template</p>
+<p>After you click Template Inspection, the software prompts you to save the current project first, then creates a new project and enters the template inspection workflow.</p>
+<p>Dialog parameters:</p>
+<div><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inspection Template</td>
+<td>Select the saved template file</td>
+</tr>
+<tr>
+<td>Detected Model</td>
+<td>Select the scan model for this inspection</td>
+</tr>
+</tbody>
+</table></div>
+<p>Operation steps:</p>
+<ol>
+<li>Click Template Inspection</li>
+<li>Save the current project as prompted</li>
+<li>The software creates a new inspection project and opens the Template Inspection dialog</li>
+<li>Select the inspection template</li>
+<li>Select the detected model</li>
+<li>Click Start to run</li>
+<li>Wait for the inspection to complete</li>
+<li>Check for unassociated or failed inspection items</li>
+<li>View the inspection results and, if necessary, complete or correct them before generating a report</li>
+</ol>
+<p>Key points:</p>
+<ul>
+<li>The template must match the type and structure of the part being inspected; otherwise the features in the template may not be located or fitted on the new scan model</li>
+<li>The position and orientation of the scan model should be as close as possible to those used when the template was created to improve the success rate of automatic inspection</li>
+<li>After the inspection is complete, verify the results item by item and correct failed or clearly abnormal items manually</li>
+<li>The Inspection Template and Detected Model must both be specified before running; the Start button becomes available once both are filled in</li>
+</ul>
+<p><img alt="083_figure_6-7-2.png" src="images/083_figure_6-7-2.png"/></p>
+<p>Caption: Figure 6-7-2 Import the inspection template and model</p>
+<p><img alt="084_figure_6-7-3.png" src="images/084_figure_6-7-3.png"/></p>
+<p>Caption: Figure 6-7-3 Run template inspection</p>
+<p><img alt="085_figure_6-7-4.png" src="images/085_figure_6-7-4.png"/></p>
+<p>Caption: Figure 6-7-4 Template inspection completed</p>
+<p>6.7.3 Applicability of Template Inspection</p>
+<p>Scenarios suitable for templates:</p>
+<ul>
+<li>Batch inspection of parts of the same model — for example, parts machined in batches from the same drawing</li>
+<li>Periodic inspection with a fixed workflow — for example, the same sampling items for each batch</li>
+</ul>
+<p>Scenarios not suitable for templates:</p>
+<ul>
+<li>When part structures differ significantly, the features in the template cannot be matched and manual inspection must be performed again</li>
+<li>When the first inspection workflow has not been validated — save it as a template only after confirming that the first inspection result is correct</li>
+</ul>
+<h2> 7 Generate Report</h2>
+<p>Organizes inspection results, fills in report information, previews, and exports the inspection report</p>
+<p>Report output includes two functions: Create Report Page organizes inspection results into image-and-table pages, and Generate Report consolidates the content and exports it.</p>
+<div><table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create Report Page</td>
+<td>Selects inspection results and generates report pages containing images and tables; multiple pages can be created</td>
+</tr>
+<tr>
+<td>Generate Report</td>
+<td>Fills in report information, selects report content, previews, and exports</td>
+</tr>
+</tbody>
+</table></div>
+<h4> 7.1 Create Report Page</h4>
+<p>Operation steps:</p>
+<ol>
+<li>Click Create Report Page</li>
+<li>Rename the report page</li>
+<li>Select the content format: Image, Table (both can be selected)</li>
+<li>In Scan Data, select the inspection data to present and move it to Select data</li>
+<li>Click OK to complete the creation</li>
+</ol>
+<p>The report page is listed under Inspection Report in the project tree and can be deleted and recreated.</p>
+<p><img alt="086_figure_7-1.png" src="images/086_figure_7-1.png"/></p>
+<p>Caption: Figure 7-1 Create Report Page</p>
+<h4> 7.2 Generate Report</h4>
+<p>Operation steps:</p>
+<ol>
+<li>Click Generate Report</li>
+<li>Fill in the report information: Title, Company, Department, Location, Project, Part, Date, and Inspector</li>
+<li>To use a company logo, click Upload Logo (PNG, JPG, or JPEG, up to 5 MB; optional)</li>
+<li>In Scan Data, select the content to include in the report and move it to Select data</li>
+<li>Click Preview to check the preview, then click OK to complete and export</li>
+</ol>
+<p>The report content usually includes the reference model, scan model, model alignment result, deviation analysis, and created report pages.</p>
+<p>The report is exported as a PDF file; select the save location and enter a file name when exporting.</p>
+<p><img alt="087_figure_7-2.png" src="images/087_figure_7-2.png"/></p>
+<p>Caption: Figure 7-2 Generate Report</p>
+<h2> 8 Project Management</h2>
+<h4> 8.1 View Object Properties</h4>
+<p>View the name, type, and geometric parameters of the currently selected object.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Select a model, feature, or inspection item</li>
+<li>View the corresponding property panel</li>
+</ol>
+<h4> 8.2 View Inspection Results</h4>
+<p>View the measured value, tolerance, and judgment result of the currently selected inspection item.</p>
+<p>Operation steps:</p>
+<ol>
+<li>Select the inspection item to view</li>
+<li>View the corresponding inspection data</li>
+<li>Check the deviation value, tolerance, and pass/fail status</li>
+</ol>
+<p>Different inspection types can display different fields, for example:</p>
+<ul>
+<li>Nominal value</li>
+<li>Actual value</li>
+<li>Deviation</li>
+<li>Tolerance upper limit</li>
+<li>Tolerance lower limit</li>
+<li>Maximum value</li>
+<li>Minimum value</li>
+<li>Average value</li>
+<li>RMS</li>
+<li>Standard deviation</li>
+<li>Inspection result</li>
+</ul>
+<p>The inspection results area shows only the currently selected inspection item and does not merge results with different fields.</p>
+<p><img alt="088_figure_8-1.png" src="images/088_figure_8-1.png"/></p>
+<p>Caption: Figure 8-1 View object properties and inspection results</p>
+<h2> 9 FAQ</h2>
+<p>Which purpose should I select when importing a mesh model?</p>
+<p>Select Reference Model if the model represents the design standard or inspection datum; select Scan Model if the model comes from actual scan results.</p>
+<p>What should I do if automatic alignment is incorrect?</p>
+<p>Use Manual Alignment to select three corresponding points and establish the initial position, then run Automatic Alignment again. If only a local region is of interest, use Local Alignment.</p>
+<p>Why can't I select objects in Datum Alignment?</p>
+<p>Datum Alignment requires the corresponding geometric features and datums to be created in advance. Check whether usable features exist on both models.</p>
+<p>Why can't Coordinate System Alignment be executed?</p>
+<p>Confirm that coordinate systems have been created on both the reference model and the scan model, and check the origin and axis directions.</p>
+<p>Why can't I select the required object when creating a feature?</p>
+<p>The current feature may depend on other geometric features. Create the dependent features first, then perform the current operation.</p>
+<p>Why can't the geometric tolerance be calculated?</p>
+<p>Check the following:</p>
+<ul>
+<li>Whether the measured feature has been created</li>
+<li>Whether the measured feature type is correct</li>
+<li>Whether the current tolerance requires a datum</li>
+<li>Whether the theoretical values and tolerance are fully filled in</li>
+</ul>
+<p>Why are not all inspection results displayed?</p>
+<p>Different inspection types use different fields, so the results area shows only the currently selected inspection item. All inspection content can be organized and output through the inspection report.</p>
+<p>How do I restore a hidden object?</p>
+<p>Click the closed-eye icon next to the object, or select Show All.</p>
+<p>How do I inspect parts of the same type repeatedly?</p>
+<p>Save the completed inspection content as a template first. Next time, click Template Inspection, save the current project as prompted, select the inspection template and the detected model in the new project, and click Start.</p>
+<p>Can I export a report without uploading a logo?</p>
+<p>Yes. The logo is optional and does not affect report preview or export.</p>
+</article>
+</body>
+</html>

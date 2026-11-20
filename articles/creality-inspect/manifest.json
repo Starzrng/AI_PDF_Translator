@@ -1,0 +1,711 @@
+{
+  "source_url": "https://wiki.creality.com/en/3d-scanner/products/inspectsoftware/tutorial",
+  "retrieved_at": "2026-11-20T10:46:24Z",
+  "content_images": 88,
+  "assets": [
+    {
+      "file": "001_figure_4-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/001_figure_4-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 234514,
+      "mode": "RGB"
+    },
+    {
+      "file": "002_figure_5-1-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/002_figure_5-1-1.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 231968,
+      "mode": "RGB"
+    },
+    {
+      "file": "003_figure_5-1-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/003_figure_5-1-2.png",
+      "width": 1920,
+      "height": 1040,
+      "bytes": 200061,
+      "mode": "RGB"
+    },
+    {
+      "file": "004_figure_5-1-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/004_figure_5-1-3.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 395582,
+      "mode": "RGB"
+    },
+    {
+      "file": "005_figure_5-1-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/005_figure_5-1-4.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 264902,
+      "mode": "RGB"
+    },
+    {
+      "file": "006_figure_5-1-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/006_figure_5-1-5.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 494607,
+      "mode": "RGB"
+    },
+    {
+      "file": "007_figure_5-1-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/007_figure_5-1-6.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 362882,
+      "mode": "RGB"
+    },
+    {
+      "file": "008_figure_5-1-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/008_figure_5-1-7.png",
+      "width": 1916,
+      "height": 1036,
+      "bytes": 357104,
+      "mode": "RGB"
+    },
+    {
+      "file": "009_figure_5-1-8.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/009_figure_5-1-8.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 484057,
+      "mode": "RGB"
+    },
+    {
+      "file": "010_figure_5-1-9.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/010_figure_5-1-9.png",
+      "width": 1916,
+      "height": 1038,
+      "bytes": 487062,
+      "mode": "RGB"
+    },
+    {
+      "file": "011_figure_5-1-10.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/011_figure_5-1-10.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 489839,
+      "mode": "RGB"
+    },
+    {
+      "file": "012_figure_5-1-11.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/012_figure_5-1-11.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 500406,
+      "mode": "RGB"
+    },
+    {
+      "file": "013_figure_5-1-12.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/013_figure_5-1-12.png",
+      "width": 1166,
+      "height": 629,
+      "bytes": 343011,
+      "mode": "RGBA"
+    },
+    {
+      "file": "014_figure_5-1-13.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/014_figure_5-1-13.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 484057,
+      "mode": "RGB"
+    },
+    {
+      "file": "015_figure_5-1-14.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/015_figure_5-1-14.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 556719,
+      "mode": "RGB"
+    },
+    {
+      "file": "016_figure_5-1-15.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/016_figure_5-1-15.png",
+      "width": 1916,
+      "height": 1041,
+      "bytes": 480537,
+      "mode": "RGB"
+    },
+    {
+      "file": "017_figure_5-1-16.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/017_figure_5-1-16.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 484057,
+      "mode": "RGB"
+    },
+    {
+      "file": "018_figure_5-1-17.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/018_figure_5-1-17.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 309693,
+      "mode": "RGB"
+    },
+    {
+      "file": "019_figure_5-1-18.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/019_figure_5-1-18.png",
+      "width": 1916,
+      "height": 1040,
+      "bytes": 327226,
+      "mode": "RGB"
+    },
+    {
+      "file": "020_figure_5-1-19.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/020_figure_5-1-19.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 342016,
+      "mode": "RGB"
+    },
+    {
+      "file": "021_figure_5-1-20.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/021_figure_5-1-20.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 484057,
+      "mode": "RGB"
+    },
+    {
+      "file": "022_figure_5-1-21.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/022_figure_5-1-21.png",
+      "width": 1918,
+      "height": 1041,
+      "bytes": 462437,
+      "mode": "RGB"
+    },
+    {
+      "file": "023_figure_5-1-22.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/023_figure_5-1-22.png",
+      "width": 1916,
+      "height": 1042,
+      "bytes": 511156,
+      "mode": "RGB"
+    },
+    {
+      "file": "024_figure_5-1-23.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/024_figure_5-1-23.png",
+      "width": 1916,
+      "height": 1038,
+      "bytes": 545951,
+      "mode": "RGB"
+    },
+    {
+      "file": "025_figure_5-1-24.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/025_figure_5-1-24.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 484057,
+      "mode": "RGB"
+    },
+    {
+      "file": "026_figure_5-1-25.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/026_figure_5-1-25.png",
+      "width": 1916,
+      "height": 1040,
+      "bytes": 1052297,
+      "mode": "RGB"
+    },
+    {
+      "file": "027_figure_5-1-26.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/027_figure_5-1-26.png",
+      "width": 1916,
+      "height": 1043,
+      "bytes": 967662,
+      "mode": "RGB"
+    },
+    {
+      "file": "028_figure_5-2-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/028_figure_5-2-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1086893,
+      "mode": "RGB"
+    },
+    {
+      "file": "029_figure_5-2-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/029_figure_5-2-2.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1091242,
+      "mode": "RGB"
+    },
+    {
+      "file": "030_figure_5-2-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/030_figure_5-2-3.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 852718,
+      "mode": "RGB"
+    },
+    {
+      "file": "031_figure_5-2-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/031_figure_5-2-4.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 866437,
+      "mode": "RGB"
+    },
+    {
+      "file": "032_figure_5-2-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/032_figure_5-2-5.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 462536,
+      "mode": "RGB"
+    },
+    {
+      "file": "033_figure_5-2-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/033_figure_5-2-6.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1074897,
+      "mode": "RGB"
+    },
+    {
+      "file": "034_figure_5-2-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/034_figure_5-2-7.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 264739,
+      "mode": "RGB"
+    },
+    {
+      "file": "035_figure_5-2-8.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/035_figure_5-2-8.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1152522,
+      "mode": "RGB"
+    },
+    {
+      "file": "036_figure_5-2-9.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/036_figure_5-2-9.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1147346,
+      "mode": "RGB"
+    },
+    {
+      "file": "037_figure_5-2-10.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/037_figure_5-2-10.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 697246,
+      "mode": "RGB"
+    },
+    {
+      "file": "038_figure_5-2-11.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/038_figure_5-2-11.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1360912,
+      "mode": "RGB"
+    },
+    {
+      "file": "039_figure_5-2-12.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/039_figure_5-2-12.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 908539,
+      "mode": "RGB"
+    },
+    {
+      "file": "040_figure_5-2-13.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/040_figure_5-2-13.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1155043,
+      "mode": "RGB"
+    },
+    {
+      "file": "041_figure_5-2-14.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/041_figure_5-2-14.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 645560,
+      "mode": "RGB"
+    },
+    {
+      "file": "042_figure_5-2-15.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/042_figure_5-2-15.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1095704,
+      "mode": "RGB"
+    },
+    {
+      "file": "043_figure_5-2-16.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/043_figure_5-2-16.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1066035,
+      "mode": "RGB"
+    },
+    {
+      "file": "044_figure_6-2-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/044_figure_6-2-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1171989,
+      "mode": "RGB"
+    },
+    {
+      "file": "045_figure_6-2-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/045_figure_6-2-2.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1165499,
+      "mode": "RGB"
+    },
+    {
+      "file": "046_figure_6-2-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/046_figure_6-2-3.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1396172,
+      "mode": "RGB"
+    },
+    {
+      "file": "047_figure_6-2-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/047_figure_6-2-4.png",
+      "width": 861,
+      "height": 1055,
+      "bytes": 85318,
+      "mode": "RGB"
+    },
+    {
+      "file": "048_figure_6-2-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/048_figure_6-2-5.png",
+      "width": 939,
+      "height": 1065,
+      "bytes": 90728,
+      "mode": "RGB"
+    },
+    {
+      "file": "049_figure_6-2-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/049_figure_6-2-6.png",
+      "width": 713,
+      "height": 1188,
+      "bytes": 193957,
+      "mode": "RGB"
+    },
+    {
+      "file": "050_figure_6-2-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/050_figure_6-2-7.png",
+      "width": 632,
+      "height": 519,
+      "bytes": 42823,
+      "mode": "RGB"
+    },
+    {
+      "file": "051_figure_6-2-8.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/051_figure_6-2-8.png",
+      "width": 602,
+      "height": 591,
+      "bytes": 40989,
+      "mode": "RGB"
+    },
+    {
+      "file": "052_figure_6-3-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/052_figure_6-3-1.png",
+      "width": 1916,
+      "height": 1040,
+      "bytes": 377755,
+      "mode": "RGB"
+    },
+    {
+      "file": "053_figure_6-3-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/053_figure_6-3-2.png",
+      "width": 1916,
+      "height": 1038,
+      "bytes": 318977,
+      "mode": "RGB"
+    },
+    {
+      "file": "054_figure_6-3-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/054_figure_6-3-3.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 723611,
+      "mode": "RGB"
+    },
+    {
+      "file": "055_figure_6-3-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/055_figure_6-3-4.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 365444,
+      "mode": "RGB"
+    },
+    {
+      "file": "056_figure_6-3-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/056_figure_6-3-5.png",
+      "width": 1916,
+      "height": 1037,
+      "bytes": 351364,
+      "mode": "RGB"
+    },
+    {
+      "file": "057_figure_6-3-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/057_figure_6-3-6.png",
+      "width": 1918,
+      "height": 1042,
+      "bytes": 460617,
+      "mode": "RGB"
+    },
+    {
+      "file": "058_figure_6-3-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/058_figure_6-3-7.png",
+      "width": 1916,
+      "height": 1039,
+      "bytes": 466419,
+      "mode": "RGB"
+    },
+    {
+      "file": "059_figure_6-3-8.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/059_figure_6-3-8.png",
+      "width": 1916,
+      "height": 1040,
+      "bytes": 496358,
+      "mode": "RGB"
+    },
+    {
+      "file": "060_figure_6-3-9.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/060_figure_6-3-9.png",
+      "width": 1916,
+      "height": 1043,
+      "bytes": 456688,
+      "mode": "RGB"
+    },
+    {
+      "file": "061_figure_6-4-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/061_figure_6-4-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 857090,
+      "mode": "RGB"
+    },
+    {
+      "file": "062_figure_6-4-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/062_figure_6-4-2.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 874473,
+      "mode": "RGB"
+    },
+    {
+      "file": "063_figure_6-4-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/063_figure_6-4-3.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 775064,
+      "mode": "RGB"
+    },
+    {
+      "file": "064_figure_6-4-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/064_figure_6-4-4.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 779519,
+      "mode": "RGB"
+    },
+    {
+      "file": "065_figure_6-4-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/065_figure_6-4-5.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 892649,
+      "mode": "RGB"
+    },
+    {
+      "file": "066_figure_6-4-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/066_figure_6-4-6.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1061750,
+      "mode": "RGB"
+    },
+    {
+      "file": "067_figure_6-4-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/067_figure_6-4-7.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1474723,
+      "mode": "RGB"
+    },
+    {
+      "file": "068_figure_6-4-8.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/068_figure_6-4-8.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1083000,
+      "mode": "RGB"
+    },
+    {
+      "file": "069_figure_6-4-9.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/069_figure_6-4-9.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1064693,
+      "mode": "RGB"
+    },
+    {
+      "file": "070_figure_6-4-10.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/070_figure_6-4-10.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1057306,
+      "mode": "RGB"
+    },
+    {
+      "file": "071_figure_6-4-11.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/071_figure_6-4-11.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1220399,
+      "mode": "RGB"
+    },
+    {
+      "file": "072_figure_6-4-12.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/072_figure_6-4-12.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1559213,
+      "mode": "RGB"
+    },
+    {
+      "file": "073_figure_6-4-13.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/073_figure_6-4-13.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1505712,
+      "mode": "RGB"
+    },
+    {
+      "file": "074_figure_6-4-14.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/074_figure_6-4-14.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1643372,
+      "mode": "RGB"
+    },
+    {
+      "file": "075_figure_6-6-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/075_figure_6-6-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 591663,
+      "mode": "RGB"
+    },
+    {
+      "file": "076_figure_6-6-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/076_figure_6-6-2.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 852476,
+      "mode": "RGB"
+    },
+    {
+      "file": "077_figure_6-6-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/077_figure_6-6-3.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 515310,
+      "mode": "RGB"
+    },
+    {
+      "file": "078_figure_6-6-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/078_figure_6-6-4.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 691717,
+      "mode": "RGB"
+    },
+    {
+      "file": "079_figure_6-6-5.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/079_figure_6-6-5.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1082572,
+      "mode": "RGB"
+    },
+    {
+      "file": "080_figure_6-6-6.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/080_figure_6-6-6.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1085391,
+      "mode": "RGB"
+    },
+    {
+      "file": "081_figure_6-6-7.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/081_figure_6-6-7.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 1306567,
+      "mode": "RGB"
+    },
+    {
+      "file": "082_figure_6-7-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/082_figure_6-7-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 636643,
+      "mode": "RGB"
+    },
+    {
+      "file": "083_figure_6-7-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/083_figure_6-7-2.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 222309,
+      "mode": "RGB"
+    },
+    {
+      "file": "084_figure_6-7-3.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/084_figure_6-7-3.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 453858,
+      "mode": "RGB"
+    },
+    {
+      "file": "085_figure_6-7-4.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/085_figure_6-7-4.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 702599,
+      "mode": "RGB"
+    },
+    {
+      "file": "086_figure_7-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/086_figure_7-1.png",
+      "width": 1031,
+      "height": 1274,
+      "bytes": 335470,
+      "mode": "RGB"
+    },
+    {
+      "file": "087_figure_7-2.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/087_figure_7-2.png",
+      "width": 1619,
+      "height": 1349,
+      "bytes": 140618,
+      "mode": "RGB"
+    },
+    {
+      "file": "088_figure_8-1.png",
+      "source_url": "https://wiki.creality.com/%E6%89%AB%E6%8F%8F%E4%BB%AA%E6%96%B0%E5%93%81%E5%90%88%E8%BE%91/inspect_software/088_figure_8-1.png",
+      "width": 2560,
+      "height": 1529,
+      "bytes": 959955,
+      "mode": "RGB"
+    }
+  ]
+}
